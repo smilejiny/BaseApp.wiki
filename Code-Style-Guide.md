@@ -1,5 +1,5 @@
 ## Android
-###Java
+### Java
 https://google.github.io/styleguide/
 * 원문 : https://google.github.io/styleguide/javaguide.html 
 * 번역1 :  [JAVA] Google Java Style Guide 번역 /
@@ -13,7 +13,7 @@ https://github.com/google/styleguide
  그리고 다운 받은 intellij-java-google-style.xml 을 선택한다.
 
 
-###Kotlin
+### Kotlin
 
 참고 
 https://ddolcat.tistory.com/526
